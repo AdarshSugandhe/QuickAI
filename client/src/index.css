@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+
+@import "tailwindcss";
+
+* {
+  font-family: "Outfit", sans-serif;
+
+  /* width */
+  ::-webkit-scrollbar {
+    width: 0.5rem;
+    /* 2 = 0.5rem */
+  }
+
+  /* track */
+  ::-webkit-scrollbar-track {
+    border-radius: 9999px;
+    /* rounded-full */
+    background-color: #343434;
+    /* gray-100 */
+  }
+
+  /* thumb */
+  ::-webkit-scrollbar-thumb {
+    border-radius: 9999px;
+    /* rounded-full */
+    background-color: #69696a;
+    /* gray-300 */
+  }
+
+  /* dark mode track */
+  .dark ::-webkit-scrollbar-track {
+    background-color: #374151;
+    /* neutral-700 */
+  }
+
+  /* dark mode thumb */
+  .dark ::-webkit-scrollbar-thumb {
+    background-color: #6b7280;
+    /* neutral-500 */
+  }
+
+}
+
+@theme {
+  --color-primary: #5044e5;
+  --color-secondary: #f8ffcd;
+}
+
+.reset-tw,
+.reset-tw * {
+  all: revert !important;
+}
+
+.cl-drawerRoot {
+  z-index: 10;
+}
